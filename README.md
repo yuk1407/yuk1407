@@ -94,10 +94,6 @@
 
 <br>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yuk1407&bg_color=0D1117&color=3776AB&line=3776AB&point=FFD43B&area=true&hide_border=true" width="100%" alt="Activity graph" />
-</div>
-
 <br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1A5FCC&height=120&section=footer" width="100%" />
